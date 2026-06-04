@@ -1,0 +1,8 @@
+{
+  "name": "Impact Lab",
+  "description": "A global journey through Impact Evaluation methods led by Minister Meowsal. Levels 1-4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
